@@ -280,7 +280,7 @@ img {
 }
 
 /* ==========================
-   PROJECTS
+   PROJECTS & CAROUSEL
 ========================== */
 
 .project-card {
@@ -289,6 +289,8 @@ img {
     overflow: hidden;
     transition: .35s;
     background: var(--card-bg);
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card:hover {
@@ -296,18 +298,28 @@ img {
     box-shadow: 0 20px 40px rgba(0, 0, 0, .15) !important;
 }
 
-.project-card img {
-    height: 220px;
+.project-card .carousel,
+.project-card .carousel-inner,
+.project-card .carousel-item {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    overflow: hidden;
+}
+
+.project-card .carousel-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     transition: .4s;
 }
 
-.project-card:hover img {
-    transform: scale(1.05);
+.project-card:hover .carousel-item img {
+    transform: scale(1.03);
 }
 
 .project-card .card-body {
     padding: 25px;
+    flex-grow: 1;
 }
 
 .project-card h4 {
@@ -323,13 +335,19 @@ img {
 
 .project-card .badge {
     margin-right: 5px;
-    margin-bottom: 10px;
+    margin-bottom: 5px;
     padding: 8px 12px;
     font-size: 13px;
 }
 
-.project-card .btn {
-    margin-right: 10px;
+.carousel-control-prev,
+.carousel-control-next {
+    opacity: 0.7;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 1;
 }
 
 /* ==========================
@@ -609,10 +627,6 @@ footer hr {
 
     .contact-box {
         padding: 20px;
-    }
-
-    .project-card img {
-        height: 180px;
     }
 
     .project-card .btn {
