@@ -225,6 +225,10 @@ img {
 /* ==========================
    ABOUT
 ========================== */
+.about-text {
+    text-align: justify;
+    text-justify: inter-word;
+}
 
 .about-image {
     width: 350px;
