@@ -1,1315 +1,368 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="John Ronan Limjoco">
-    <meta name="description" content="Portfolio of John Ronan Limjoco, an aspiring Full Stack Developer showcasing web development projects, technical skills, and professional experience.">
-    <meta name="theme-color" content="#212529">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>John Ronan Limjoco | Junior Frontend Developer</title>
+  <meta name="author" content="John Ronan Limjoco">
+  <meta name="description" content="John Ronan Limjoco is a junior frontend developer in Pampanga, Philippines. See projects built with React, JavaScript, Node.js and Supabase.">
+  <meta name="theme-color" content="#14213d">
 
-    <title>John Ronan Limjoco | Web Developer Portfolio</title>
+  <!-- Link previews. After deploying, change og:image to a full https:// URL. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="John Ronan Limjoco | Junior Frontend Developer">
+  <meta property="og:description" content="Projects built with React, JavaScript, Node.js and Supabase.">
+  <meta property="og:image" content="2x2.png">
 
-    <!-- Theme pre-loader -->
-    <script>
-        (function () {
-            try {
-                var saved = localStorage.getItem("theme");
-                var preferred = saved ||
-                    (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  <!-- Set the theme before the page paints -->
+  <script>
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem("theme"); } catch (e) {}
+      theme = theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-bs-theme", theme);
+    })();
+  </script>
 
-                document.documentElement.setAttribute("data-theme", preferred);
-            } catch (error) {
-                document.documentElement.setAttribute("data-theme", "dark");
-            }
-        })();
-    </script>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Bootstrap 5 & Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
 </head>
-
 <body>
-
-    <!-- NAVIGATION -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow sticky-top">
-        <div class="container">
-
-            <a class="navbar-brand fw-bold" href="#home">John Ronan</a>
-
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse"
-                data-bs-target="#navbar"
-                aria-controls="navbar"
-                aria-expanded="false"
-                aria-label="Toggle navigation">
-
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbar">
-
-                <ul class="navbar-nav ms-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#home">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#about">About</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#skills">Skills</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projects">Projects</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#experience">Experience</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contact">Contact</a>
-                    </li>
-
-                </ul>
-
-                <button id="themeToggle"
-                    class="theme-toggle ms-lg-3"
-                    type="button"
-                    aria-label="Toggle dark mode"
-                    title="Toggle dark / light mode">
-
-                    <i class="bi bi-moon-stars-fill"></i>
-                </button>
-
-            </div>
-        </div>
-    </nav>
-
-
-    <!-- HOME / HERO -->
-    <section id="home" class="hero">
-
-        <div class="container">
-
-            <div class="row align-items-center">
-
-                <div class="col-lg-6">
-
-                    <span class="hero-subtitle">Hello, I'm</span>
-
-                    <h1 class="display-4 fw-bold mt-3">
-                        John Ronan<br>Limjoco
-                    </h1>
-
-                    <h3 class="text-primary mt-3">
-                        Junior Frontend Developer | Aspiring Full Stack Developer
-                    </h3>
-
-                    <p class="lead mt-4">
-                        I'm an Information Systems graduate passionate about building
-                        modern, responsive, and user-friendly web applications.
-                        I enjoy developing intuitive interfaces and exploring full-stack
-                        technologies through hands-on projects using HTML, CSS,
-                        JavaScript, Bootstrap, Node.js, Express.js, and Supabase.
-                        I'm continuously learning and eager to contribute to real-world
-                        software development projects.
-                    </p>
-
-                    <div class="mt-4">
-
-                        <a href="John Ronan Limjoco (RESUME).pdf"
-                            class="btn btn-primary btn-lg me-3"
-                            download>
-                            <i class="bi bi-download me-1"></i>
-                            Download Resume
-                        </a>
-
-                        <a href="#contact" class="btn btn-outline-dark btn-lg">
-                            Contact Me
-                        </a>
-
-                    </div>
-
-                    <div class="social-icons mt-5">
-
-                        <a href="https://github.com/LimPogi"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="GitHub Profile">
-                            <i class="bi bi-github"></i>
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="LinkedIn Profile">
-                            <i class="bi bi-linkedin"></i>
-                        </a>
-
-                        <a href="https://www.facebook.com/LimjocoJohn6"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="Facebook Profile">
-                            <i class="bi bi-facebook"></i>
-                        </a>
-
-                    </div>
-
-                </div>
-
-                <div class="col-lg-6 text-center mt-5 mt-lg-0">
-
-                    <img src="2x2.png"
-                        class="img-fluid profile-image"
-                        alt="Professional portrait of John Ronan Limjoco"
-                        loading="eager">
-
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-
-    <!-- ABOUT -->
-    <section id="about" class="py-5">
-
-        <div class="container">
-
-            <div class="text-center mb-5">
-
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Get to know me better.</p>
-
-            </div>
-
-            <div class="row justify-content-center">
-
-                <div class="col-lg-8 col-md-10">
-
-                    <h3 class="fw-bold mb-4 text-center">
-                        Aspiring Junior Frontend Developer
-                    </h3>
-
-                    <p class="about-text">
-                        Hi! I'm <strong>John Ronan C. Limjoco</strong>, an
-                        Information Systems graduate interested in building
-                        modern, responsive, and user-friendly web applications.
-                        I enjoy turning ideas into functional interfaces and
-                        continuously improving my development skills through
-                        practical projects.
-                    </p>
-
-                    <p class="about-text">
-                        During my time as an Associate System Developer Trainee
-                        at Sumidenso Automotive Technologies Asia Corporation,
-                        I focused on learning C# fundamentals, object-oriented
-                        programming (OOP), and software development concepts
-                        through training sessions, discussions, and programming
-                        exercises. This experience helped strengthen my
-                        understanding of programming fundamentals and
-                        problem-solving.
-                    </p>
-
-                    <p class="about-text">
-                        Before pursuing software development, I worked as a
-                        Content Moderator at Teleperformance Clark, where I
-                        reviewed Facebook Marketplace listings and helped
-                        enforce platform policies. This role developed my
-                        attention to detail, critical thinking, adaptability,
-                        and ability to work in a fast-paced environment.
-                    </p>
-
-                    <p class="about-text">
-                        I am currently expanding my web development knowledge
-                        through personal projects involving frontend interfaces,
-                        REST APIs, backend development, and database integration.
-                        My goal is to grow into a Full Stack Developer and
-                        contribute to building useful and reliable software
-                        applications.
-                    </p>
-
-
-                    <div class="row mt-4 justify-content-center">
-
-                        <div class="col-sm-5 col-md-4">
-
-                            <ul class="list-unstyled info-list">
-
-                                <li>
-                                    <strong>Name:</strong>
-                                    John Ronan Limjoco
-                                </li>
-
-                                <li>
-                                    <strong>Email:</strong>
-                                    <a href="mailto:cirolimjoco@gmail.com">
-                                        cirolimjoco@gmail.com
-                                    </a>
-                                </li>
-
-                                <li>
-                                    <strong>Phone:</strong>
-                                    0919-316-4052
-                                </li>
-
-                            </ul>
-
-                        </div>
-
-                        <div class="col-sm-5 col-md-4">
-
-                            <ul class="list-unstyled info-list">
-
-                                <li>
-                                    <strong>Location:</strong>
-                                    Pampanga, Philippines
-                                </li>
-
-                                <li>
-                                    <strong>Education:</strong>
-                                    BS Information Systems
-                                </li>
-
-                                <li>
-                                    <strong>Status:</strong>
-                                    Open to Work
-                                </li>
-
-                            </ul>
-
-                        </div>
-
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- TECHNICAL SKILLS -->
-    <section id="skills" class="py-5 bg-light">
-
-        <div class="container">
-
-            <div class="text-center mb-5">
-
-                <h2 class="section-title">Technical Skills</h2>
-
-                <p class="section-subtitle">
-                    Technologies and tools I have studied and used in my projects.
-                </p>
-
-            </div>
-
-            <div class="row g-4">
-
-                <!-- FRONTEND -->
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-window fs-1"></i>
-
-                        <h4 class="mt-3">Frontend</h4>
-
-                        <ul class="list-unstyled mt-3">
-
-                            <li>HTML5</li>
-                            <li>CSS3</li>
-                            <li>JavaScript (ES6+)</li>
-                            <li>Bootstrap 5</li>
-                            <li>React.js (Vite)</li>
-                            <li>Tailwind CSS</li>
-                            <li>jQuery</li>
-
-                        </ul>
-
-                    </div>
-
-                </div>
-
-
-                <!-- BACKEND -->
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-server fs-1"></i>
-
-                        <h4 class="mt-3">Backend</h4>
-
-                        <ul class="list-unstyled mt-3">
-
-                            <li>Node.js</li>
-                            <li>Express.js</li>
-                            <li>REST API Integration</li>
-                            <li>JWT Authentication</li>
-                            <li>bcrypt</li>
-                            <li>C# Fundamentals</li>
-
-                        </ul>
-
-                    </div>
-
-                </div>
-
-
-                <!-- DATABASE -->
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-database fs-1"></i>
-
-                        <h4 class="mt-3">Database</h4>
-
-                        <ul class="list-unstyled mt-3">
-
-                            <li>PostgreSQL</li>
-                            <li>Supabase</li>
-                            <li>MySQL</li>
-                            <li>SQL Server</li>
-
-                        </ul>
-
-                    </div>
-
-                </div>
-
-
-                <!-- TOOLS -->
-                <div class="col-lg-3 col-md-6">
-
-                    <div class="skill-card">
-
-                        <i class="bi bi-tools fs-1"></i>
-
-                        <h4 class="mt-3">Tools</h4>
-
-                        <ul class="list-unstyled mt-3">
-
-                            <li>Git</li>
-                            <li>GitHub</li>
-                            <li>Visual Studio Code</li>
-                            <li>Shopify</li>
-                            <li>Render</li>
-                            <li>Vercel</li>
-                            <li>Netlify</li>
-
-                        </ul>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-
-    <!-- PROJECTS -->
-    <section id="projects" class="py-5">
-
-        <div class="container">
-
-            <div class="text-center mb-5">
-
-                <h2 class="section-title">My Projects</h2>
-
-                <p class="section-subtitle">
-                    A showcase of my web development and e-commerce work.
-                </p>
-
-            </div>
-
-            <div class="row g-4">
-
-
-                <!-- PROJECT 1: OAKTHEME -->
-                <div class="col-lg-6">
-
-                    <div class="card project-card h-100 shadow">
-
-                        <div id="carouselOakTheme"
-                            class="carousel slide"
-                            data-bs-ride="carousel"
-                            data-bs-interval="3500">
-
-                            <div class="carousel-indicators">
-
-                                <button type="button"
-                                    data-bs-target="#carouselOakTheme"
-                                    data-bs-slide-to="0"
-                                    class="active"
-                                    aria-current="true"
-                                    aria-label="Slide 1"></button>
-
-                                <button type="button"
-                                    data-bs-target="#carouselOakTheme"
-                                    data-bs-slide-to="1"
-                                    aria-label="Slide 2"></button>
-
-                                <button type="button"
-                                    data-bs-target="#carouselOakTheme"
-                                    data-bs-slide-to="2"
-                                    aria-label="Slide 3"></button>
-
-                                <button type="button"
-                                    data-bs-target="#carouselOakTheme"
-                                    data-bs-slide-to="3"
-                                    aria-label="Slide 4"></button>
-
-                            </div>
-
-                            <div class="carousel-inner">
-
-                                <div class="carousel-item active">
-                                    <img src="Shopify/1.jpg"
-                                        class="d-block w-100"
-                                        alt="OakTheme Shopify homepage">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="Shopify/2.jpg"
-                                        class="d-block w-100"
-                                        alt="OakTheme Shopify storefront">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="Shopify/3.jpg"
-                                        class="d-block w-100"
-                                        alt="OakTheme Shopify product section">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="Shopify/4.jpg"
-                                        class="d-block w-100"
-                                        alt="OakTheme Shopify store design">
-                                </div>
-
-                            </div>
-
-                            <button class="carousel-control-prev"
-                                type="button"
-                                data-bs-target="#carouselOakTheme"
-                                data-bs-slide="prev">
-
-                                <span class="carousel-control-prev-icon"
-                                    aria-hidden="true"></span>
-
-                                <span class="visually-hidden">Previous</span>
-
-                            </button>
-
-                            <button class="carousel-control-next"
-                                type="button"
-                                data-bs-target="#carouselOakTheme"
-                                data-bs-slide="next">
-
-                                <span class="carousel-control-next-icon"
-                                    aria-hidden="true"></span>
-
-                                <span class="visually-hidden">Next</span>
-
-                            </button>
-
-                        </div>
-
-
-                        <div class="card-body">
-
-                            <h4 class="card-title">
-                                OakTheme – Shopify E-commerce Store
-                            </h4>
-
-                            <p class="card-text">
-                                A specialty coffee e-commerce storefront
-                                customized using Shopify. The project focuses
-                                on creating a cohesive brand experience through
-                                product presentation, organized layouts,
-                                consistent visual styling, and a user-friendly
-                                shopping experience.
-                            </p>
-
-                            <div class="d-flex flex-wrap gap-1 mb-2">
-
-                                <span class="badge bg-success">Shopify</span>
-                                <span class="badge bg-dark">E-commerce</span>
-                                <span class="badge bg-primary">Store Customization</span>
-                                <span class="badge bg-secondary">Responsive Design</span>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="card-footer bg-white border-0 d-flex gap-2">
-
-                            <a href="https://oaktheme-eidy9vb0.myshopify.com/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-primary flex-grow-1">
-
-                                <i class="bi bi-shop me-1"></i>
-                                Live Store
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- PROJECT 2: STOCKWISE -->
-                <div class="col-lg-6">
-
-                    <div class="card project-card h-100 shadow">
-
-                        <div id="carouselStockWise"
-                            class="carousel slide"
-                            data-bs-ride="carousel"
-                            data-bs-interval="3500">
-
-                            <div class="carousel-indicators">
-
-                                <button type="button"
-                                    data-bs-target="#carouselStockWise"
-                                    data-bs-slide-to="0"
-                                    class="active"
-                                    aria-current="true"
-                                    aria-label="Slide 1"></button>
-
-                                <button type="button"
-                                    data-bs-target="#carouselStockWise"
-                                    data-bs-slide-to="1"
-                                    aria-label="Slide 2"></button>
-
-                                <button type="button"
-                                    data-bs-target="#carouselStockWise"
-                                    data-bs-slide-to="2"
-                                    aria-label="Slide 3"></button>
-
-                            </div>
-
-                            <div class="carousel-inner">
-
-                                <div class="carousel-item active">
-                                    <img src="StockWise/s1.jpg"
-                                        class="d-block w-100"
-                                        alt="StockWise dashboard overview">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="StockWise/s2.jpg"
-                                        class="d-block w-100"
-                                        alt="StockWise product inventory management">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="StockWise/s3.jpg"
-                                        class="d-block w-100"
-                                        alt="StockWise stock movement tracking">
-                                </div>
-
-                            </div>
-
-                            <button class="carousel-control-prev"
-                                type="button"
-                                data-bs-target="#carouselStockWise"
-                                data-bs-slide="prev">
-
-                                <span class="carousel-control-prev-icon"
-                                    aria-hidden="true"></span>
-
-                                <span class="visually-hidden">Previous</span>
-
-                            </button>
-
-                            <button class="carousel-control-next"
-                                type="button"
-                                data-bs-target="#carouselStockWise"
-                                data-bs-slide="next">
-
-                                <span class="carousel-control-next-icon"
-                                    aria-hidden="true"></span>
-
-                                <span class="visually-hidden">Next</span>
-
-                            </button>
-
-                        </div>
-
-
-                        <div class="card-body">
-
-                            <h4 class="card-title">
-                                StockWise – Inventory Management System
-                            </h4>
-
-                            <p class="card-text">
-                                A full-stack inventory management application
-                                that allows users to manage products, monitor
-                                stock levels, record incoming and outgoing
-                                inventory, and review low-stock alerts.
-                                It features a responsive dashboard connected
-                                to a REST API and PostgreSQL database.
-                            </p>
-
-                            <div class="d-flex flex-wrap gap-1 mb-2">
-
-                                <span class="badge bg-primary">HTML5</span>
-                                <span class="badge bg-info text-dark">CSS3</span>
-                                <span class="badge bg-warning text-dark">JavaScript</span>
-                                <span class="badge bg-dark">Node.js</span>
-                                <span class="badge bg-secondary">Express.js</span>
-                                <span class="badge bg-success">Supabase</span>
-                                <span class="badge bg-primary">PostgreSQL</span>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="card-footer bg-white border-0 d-flex gap-2">
-
-                            <a href="https://stockwiseee-dgjfrakkq-limpogis-projects.vercel.app/#dashboard"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-primary flex-grow-1">
-
-                                <i class="bi bi-box-arrow-up-right me-1"></i>
-                                Live Demo
-
-                            </a>
-
-                            <a href="https://github.com/LimPogi/StockWise"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="btn btn-outline-dark flex-grow-1">
-
-                                <i class="bi bi-github me-1"></i>
-                                GitHub Repo
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- PROJECT 4: PROJECT 3: TASKFLOW -->
-<div class="col-lg-6">
-    <div class="card project-card h-100 shadow">
-
-        <!-- TASKFLOW SCREENSHOTS -->
-        <div id="carouselTaskFlow"
-            class="carousel slide"
-            data-bs-ride="carousel"
-            data-bs-interval="3500">
-
-            <div class="carousel-indicators">
-                <button type="button"
-                    data-bs-target="#carouselTaskFlow"
-                    data-bs-slide-to="0"
-                    class="active"
-                    aria-current="true"
-                    aria-label="Slide 1"></button>
-
-                <button type="button"
-                    data-bs-target="#carouselTaskFlow"
-                    data-bs-slide-to="1"
-                    aria-label="Slide 2"></button>
-
-                <button type="button"
-                    data-bs-target="#carouselTaskFlow"
-                    data-bs-slide-to="2"
-                    aria-label="Slide 3"></button>
-            </div>
-
-            <div class="carousel-inner">
-
-                <div class="carousel-item active">
-                    <img src="TaskFlow/T1.jpg"
-                        class="d-block w-100"
-                        alt="TaskFlow workspace dashboard">
-                </div>
-
-                <div class="carousel-item">
-                    <img src="TaskFlow/T2.jpg"
-                        class="d-block w-100"
-                        alt="TaskFlow Kanban task board">
-                </div>
-
-                <div class="carousel-item">
-                    <img src="TaskFlow/T3.jpg"
-                        class="d-block w-100"
-                        alt="TaskFlow task management interface">
-                </div>
-
-                <div class="carousel-item">
-                    <img src="TaskFlow/T4.jpg"
-                        class="d-block w-100"
-                        alt="TaskFlow task management interface">
-                </div>
-
-                <div class="carousel-item">
-                    <img src="TaskFlow/T5.jpg"
-                        class="d-block w-100"
-                        alt="TaskFlow task management interface">
-                </div>
-
-            </div>
-
-            <button class="carousel-control-prev"
-                type="button"
-                data-bs-target="#carouselTaskFlow"
-                data-bs-slide="prev">
-                <span class="carousel-control-prev-icon"
-                    aria-hidden="true"></span>
-                <span class="visually-hidden">Previous</span>
-            </button>
-
-            <button class="carousel-control-next"
-                type="button"
-                data-bs-target="#carouselTaskFlow"
-                data-bs-slide="next">
-                <span class="carousel-control-next-icon"
-                    aria-hidden="true"></span>
-                <span class="visually-hidden">Next</span>
-            </button>
-
-        </div>
-
-        <!-- PROJECT DETAILS -->
-        <div class="card-body">
-            <h4 class="card-title">
-                TaskFlow – Task Management Application
-            </h4>
-
-            <p class="card-text">
-                A responsive task management application built with React
-                and Supabase. Users can create, edit, delete, and organize
-                tasks through a Kanban-style board, set priorities and due
-                dates, track completion progress, and filter or search tasks.
-                It also includes user authentication and account-based task
-                management.
-            </p>
-
-            <div class="d-flex flex-wrap gap-1 mb-2">
-                <span class="badge bg-primary">React.js</span>
-                <span class="badge bg-info text-dark">Vite</span>
-                <span class="badge bg-warning text-dark">JavaScript</span>
-                <span class="badge bg-dark">Supabase</span>
-                <span class="badge bg-success">PostgreSQL</span>
-                <span class="badge bg-secondary">Authentication</span>
-                <span class="badge bg-primary">Lucide Icons</span>
-            </div>
-        </div>
-
-        <!-- PROJECT LINKS -->
-        <div class="card-footer bg-white border-0 d-flex gap-2">
-
-            <a href="https://task-flow-silk-rho.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-primary flex-grow-1">
-
-                <i class="bi bi-box-arrow-up-right me-1"></i>
-                Live Demo
-            </a>
-
-            <a href="https://github.com/LimPogi/TaskFlow"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-outline-dark flex-grow-1">
-
-                <i class="bi bi-github me-1"></i>
-                GitHub Repo
-            </a>
-
-        </div>
-
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Main">
+    <div class="container">
+      <a class="navbar-brand" href="#home">John Ronan</a>
+      <div class="d-flex align-items-center gap-2 order-lg-2">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch color theme">
+          <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse order-lg-1" id="navbar">
+        <ul class="navbar-nav ms-auto me-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
     </div>
-</div>
+  </nav>
 
-                <!-- PROJECT 4: NOVA DIGITAL SOLUTIONS -->
-                <div class="col-lg-6">
-
-                    <div class="card project-card h-100 shadow">
-
-                        <!-- Visual project preview; replace with screenshots when available -->
-                        <div class="d-flex align-items-center justify-content-center text-center p-5"
-                            style="min-height: 280px; background: linear-gradient(135deg, #101b36, #244b80); color: white;">
-
-                            <div>
-
-                                <i class="bi bi-window-stack"
-                                    style="font-size: 4rem;"></i>
-
-                                <h2 class="fw-bold mt-3">
-                                    NOVA
-                                </h2>
-
-                                <p class="mb-0">
-                                    DIGITAL SOLUTIONS
-                                </p>
-
-                                <small class="d-block mt-2 opacity-75">
-                                    Business Landing Page
-                                </small>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="card-body">
-
-                            <h4 class="card-title">
-                                Nova Digital Solutions – Business Landing Page
-                            </h4>
-
-                            <p class="card-text">
-                                A responsive business landing page designed
-                                to present digital services through a clean
-                                layout, clear content sections, and intuitive
-                                navigation. Built with a focus on responsive
-                                design, usability, and interactive frontend
-                                elements.
-                            </p>
-
-                            <div class="d-flex flex-wrap gap-1 mb-2">
-
-                                <span class="badge bg-primary">HTML5</span>
-                                <span class="badge bg-info text-dark">CSS3</span>
-                                <span class="badge bg-warning text-dark">JavaScript</span>
-                                <span class="badge bg-secondary">Bootstrap 5</span>
-                                <span class="badge bg-dark">Responsive Design</span>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+  <main id="main">
+    <header id="home" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>John Ronan Limjoco</h1>
+          <p class="hero-role">Junior frontend developer, working toward full stack</p>
+          <p class="hero-text">I'm an Information Systems graduate in Pampanga, Philippines. I build responsive web apps with JavaScript, React and Bootstrap, backed by Node.js, Express and Supabase.</p>
+          <div class="actions">
+            <a class="btn btn-brand" href="#projects">View projects</a>
+            <a class="btn btn-line" href="John%20Ronan%20Limjoco%20(RESUME).pdf" download><i class="bi bi-download" aria-hidden="true"></i> Download resume</a>
+          </div>
+          <div class="socials">
+          <a href="https://github.com/LimPogi" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/LimjocoJohn6" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+          </div>
         </div>
+        <div class="portrait">
+          <img src="2x2.png" alt="Portrait of John Ronan Limjoco" width="600" height="600" fetchpriority="high">
+          <p class="status">Open to work</p>
+        </div>
+      </div>
+    </header>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+
+      <article class="project">
+        <div class="shot">
+          <div id="carouselTaskFlow" class="carousel slide" data-bs-interval="false" aria-label="TaskFlow screenshots">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="TaskFlow/T1.jpg" alt="TaskFlow workspace dashboard" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="TaskFlow/T2.jpg" alt="TaskFlow Kanban task board" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="TaskFlow/T3.jpg" alt="TaskFlow task management interface" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="TaskFlow/T4.jpg" alt="TaskFlow additional task management view" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="TaskFlow/T5.jpg" alt="TaskFlow additional application view" width="1600" height="900" loading="lazy">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselTaskFlow" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous TaskFlow screenshot</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselTaskFlow" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next TaskFlow screenshot</span>
+            </button>
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselTaskFlow" data-bs-slide-to="0" aria-label="Show screenshot 1" class="active" aria-current="true"></button>
+              <button type="button" data-bs-target="#carouselTaskFlow" data-bs-slide-to="1" aria-label="Show screenshot 2"></button>
+              <button type="button" data-bs-target="#carouselTaskFlow" data-bs-slide-to="2" aria-label="Show screenshot 3"></button>
+              <button type="button" data-bs-target="#carouselTaskFlow" data-bs-slide-to="3" aria-label="Show screenshot 4"></button>
+              <button type="button" data-bs-target="#carouselTaskFlow" data-bs-slide-to="4" aria-label="Show screenshot 5"></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>TaskFlow</h3>
+          <p class="project-kind">Task Management Application</p>
+          <p>A responsive task management application built with React and Supabase. Users can create, edit, delete, and organize tasks through a Kanban-style board, set priorities and due dates, track completion progress, and filter or search tasks. It also includes user authentication and account-based task management.</p>
+          <ul class="tags" aria-label="Built with"><li>React.js</li><li>Vite</li><li>JavaScript</li><li>Supabase</li><li>PostgreSQL</li><li>Authentication</li><li>Lucide Icons</li></ul>
+          <div class="actions">
+            <a class="btn btn-brand" href="https://task-flow-silk-rho.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo<span class="visually-hidden"> for TaskFlow (opens in a new tab)</span></a>
+            <a class="btn btn-line" href="https://github.com/LimPogi/TaskFlow" target="_blank" rel="noopener noreferrer">GitHub Repo<span class="visually-hidden"> for TaskFlow (opens in a new tab)</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot">
+          <div id="carouselStockWise" class="carousel slide" data-bs-interval="false" aria-label="StockWise screenshots">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="StockWise/s1.jpg" alt="StockWise dashboard overview" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="StockWise/s2.jpg" alt="StockWise product inventory management" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="StockWise/s3.jpg" alt="StockWise stock movement tracking" width="1600" height="900" loading="lazy">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselStockWise" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous StockWise screenshot</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselStockWise" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next StockWise screenshot</span>
+            </button>
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselStockWise" data-bs-slide-to="0" aria-label="Show screenshot 1" class="active" aria-current="true"></button>
+              <button type="button" data-bs-target="#carouselStockWise" data-bs-slide-to="1" aria-label="Show screenshot 2"></button>
+              <button type="button" data-bs-target="#carouselStockWise" data-bs-slide-to="2" aria-label="Show screenshot 3"></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>StockWise</h3>
+          <p class="project-kind">Inventory Management System</p>
+          <p>A full-stack inventory management application that allows users to manage products, monitor stock levels, record incoming and outgoing inventory, and review low-stock alerts. It features a responsive dashboard connected to a REST API and PostgreSQL database.</p>
+          <ul class="tags" aria-label="Built with"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Node.js</li><li>Express.js</li><li>Supabase</li><li>PostgreSQL</li></ul>
+          <div class="actions">
+            <a class="btn btn-brand" href="https://stockwiseee-dgjfrakkq-limpogis-projects.vercel.app/#dashboard" target="_blank" rel="noopener noreferrer">Live Demo<span class="visually-hidden"> for StockWise (opens in a new tab)</span></a>
+            <a class="btn btn-line" href="https://github.com/LimPogi/StockWise" target="_blank" rel="noopener noreferrer">GitHub Repo<span class="visually-hidden"> for StockWise (opens in a new tab)</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot">
+          <div id="carouselNDS" class="carousel slide" data-bs-interval="false" aria-label="Nova Digital Solutions screenshots">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="NDS/NDS1.jpg" alt="Nova Digital Solutions homepage screenshot" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="NDS/NDS2.jpg" alt="Nova Digital Solutions about section screenshot" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="NDS/NDS3.jpg" alt="Nova Digital Solutions services section screenshot" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="NDS/NDS4.jpg" alt="Nova Digital Solutions projects section screenshot" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="NDS/NDS5.jpg" alt="Nova Digital Solutions contact section screenshot" width="1600" height="900" loading="lazy">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselNDS" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous Nova Digital Solutions screenshot</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselNDS" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next Nova Digital Solutions screenshot</span>
+            </button>
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselNDS" data-bs-slide-to="0" aria-label="Show screenshot 1" class="active" aria-current="true"></button>
+              <button type="button" data-bs-target="#carouselNDS" data-bs-slide-to="1" aria-label="Show screenshot 2"></button>
+              <button type="button" data-bs-target="#carouselNDS" data-bs-slide-to="2" aria-label="Show screenshot 3"></button>
+              <button type="button" data-bs-target="#carouselNDS" data-bs-slide-to="3" aria-label="Show screenshot 4"></button>
+              <button type="button" data-bs-target="#carouselNDS" data-bs-slide-to="4" aria-label="Show screenshot 5"></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>Nova Digital Solutions</h3>
+          <p class="project-kind">Business Landing Page</p>
+          <p>A responsive business landing page designed to showcase digital services through a modern layout, interactive full-page navigation, and dedicated sections for company information, services, projects, and contact details. Built with a focus on responsive design, usability, and frontend development.</p>
+          <ul class="tags" aria-label="Built with"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap 5</li><li>Responsive Design</li></ul>
+          <div class="actions">
+            <a class="btn btn-brand" href="https://nds687.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo<span class="visually-hidden"> for Nova Digital Solutions (opens in a new tab)</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="shot">
+          <div id="carouselOakTheme" class="carousel slide" data-bs-interval="false" aria-label="OakTheme screenshots">
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="Shopify/1.jpg" alt="OakTheme Shopify homepage" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="Shopify/2.jpg" alt="OakTheme Shopify storefront" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="Shopify/3.jpg" alt="OakTheme Shopify product section" width="1600" height="900" loading="lazy">
+              </div>
+              <div class="carousel-item">
+                <img src="Shopify/4.jpg" alt="OakTheme Shopify store design" width="1600" height="900" loading="lazy">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselOakTheme" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous OakTheme screenshot</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselOakTheme" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next OakTheme screenshot</span>
+            </button>
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselOakTheme" data-bs-slide-to="0" aria-label="Show screenshot 1" class="active" aria-current="true"></button>
+              <button type="button" data-bs-target="#carouselOakTheme" data-bs-slide-to="1" aria-label="Show screenshot 2"></button>
+              <button type="button" data-bs-target="#carouselOakTheme" data-bs-slide-to="2" aria-label="Show screenshot 3"></button>
+              <button type="button" data-bs-target="#carouselOakTheme" data-bs-slide-to="3" aria-label="Show screenshot 4"></button>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3>OakTheme</h3>
+          <p class="project-kind">Shopify E-commerce Store</p>
+          <p>A specialty coffee e-commerce storefront customized using Shopify. The project focuses on creating a cohesive brand experience through product presentation, organized layouts, consistent visual styling, and a user-friendly shopping experience.</p>
+          <ul class="tags" aria-label="Built with"><li>Shopify</li><li>E-commerce</li><li>Store Customization</li><li>Responsive Design</li></ul>
+          <p class="store-pass">Store password: <code>cheore</code></p>
+          <div class="actions">
+            <a class="btn btn-brand" href="https://oaktheme-eidy9vb0.myshopify.com/" target="_blank" rel="noopener noreferrer">Live Store<span class="visually-hidden"> for OakTheme (opens in a new tab)</span></a>
+          </div>
+        </div>
+      </article>
+      </div>
     </section>
 
-
-    <!-- PROFESSIONAL EXPERIENCE -->
-    <section id="experience" class="py-5 bg-light">
-
-        <div class="container">
-
-            <div class="text-center mb-5">
-
-                <h2 class="section-title">Professional Experience</h2>
-
-                <p class="section-subtitle">
-                    My professional background and learning experience.
-                </p>
-
-            </div>
-
-            <div class="timeline">
-
-
-                <!-- EXPERIENCE 1 -->
-                <div class="timeline-item">
-
-                    <h4>Associate System Developer Trainee</h4>
-
-                    <h6 class="text-primary">
-                        Sumidenso Automotive Technologies Asia Corporation
-                    </h6>
-
-                    <p class="ps-3">
-                        <small>Training Experience</small>
-                    </p>
-
-                    <ul class="ps-3">
-
-                        <li>
-                            Studied C# programming fundamentals through
-                            structured training sessions and exercises.
-                        </li>
-
-                        <li>
-                            Learned object-oriented programming (OOP)
-                            concepts and basic programming principles.
-                        </li>
-
-                        <li>
-                            Participated in technical discussions and
-                            programming activities focused on C#.
-                        </li>
-
-                        <li>
-                            Developed an understanding of software
-                            development fundamentals and problem-solving.
-
-                        </li>
-
-                    </ul>
-
-                </div>
-
-
-                <!-- EXPERIENCE 2 -->
-                <div class="timeline-item">
-
-                    <h4>Content Moderator</h4>
-
-                    <h6 class="text-primary">
-                        Teleperformance Clark
-                    </h6>
-
-                    <p class="ps-3">
-                        <small>June 2025 – May 2026</small>
-                    </p>
-
-                    <ul class="ps-3">
-
-                        <li>
-                            Reviewed Facebook Marketplace listings
-                            to ensure compliance with platform policies.
-                        </li>
-
-                        <li>
-                            Identified and flagged content that violated
-                            platform guidelines.
-                        </li>
-
-                        <li>
-                            Maintained accuracy and attention to detail
-                            while processing moderation tasks.
-                        </li>
-
-                        <li>
-                            Worked in a fast-paced, quality-driven
-                            environment while meeting performance targets.
-                        </li>
-
-                    </ul>
-
-                </div>
-
-            </div>
-
+    <section id="skills" class="section section-tint">
+      <div class="container">
+        <h2>Technical skills</h2>
+        <p class="intro">Technologies and tools I have studied and used in my projects.</p>
+        <div class="skill-row">
+          <h3>Frontend</h3>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript (ES6+)</li><li>Bootstrap 5</li><li>React.js (Vite)</li><li>Tailwind CSS</li><li>jQuery</li></ul>
         </div>
+        <div class="skill-row">
+          <h3>Backend</h3>
+          <ul class="tags"><li>Node.js</li><li>Express.js</li><li>REST API Integration</li><li>JWT Authentication</li><li>bcrypt</li><li>C# Fundamentals</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3>Database</h3>
+          <ul class="tags"><li>PostgreSQL</li><li>Supabase</li><li>MySQL</li><li>SQL Server</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3>Tools</h3>
+          <ul class="tags"><li>Git</li><li>GitHub</li><li>Visual Studio Code</li><li>Shopify</li><li>Render</li><li>Vercel</li><li>Netlify</li></ul>
+        </div>
+      </div>
     </section>
 
-
-    <!-- CONTACT -->
-    <section id="contact" class="py-5">
-
-        <div class="container">
-
-            <div class="text-center mb-5">
-
-                <h2 class="section-title">Contact Me</h2>
-
-                <p class="section-subtitle">
-                    Have an opportunity or project in mind? Feel free to reach out.
-                </p>
-
-            </div>
-
-            <div class="row justify-content-center">
-
-                <div class="col-lg-8">
-
-                    <div class="contact-box shadow">
-
-                        <div class="row text-center">
-
-                            <div class="col-md-4">
-
-                                <i class="bi bi-envelope-fill fs-1"></i>
-
-                                <h5 class="mt-3">Email</h5>
-
-                                <p>
-                                    <a href="mailto:cirolimjoco@gmail.com">
-                                        cirolimjoco@gmail.com
-                                    </a>
-                                </p>
-
-                            </div>
-
-
-                            <div class="col-md-4">
-
-                                <i class="bi bi-telephone-fill fs-1"></i>
-
-                                <h5 class="mt-3">Phone</h5>
-
-                                <p>0919-316-4052</p>
-
-                            </div>
-
-
-                            <div class="col-md-4">
-
-                                <i class="bi bi-geo-alt-fill fs-1"></i>
-
-                                <h5 class="mt-3">Location</h5>
-
-                                <p>Pampanga, Philippines</p>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Experience</h2>
+        <article class="job">
+          <div>
+            <h3>Associate System Developer Trainee</h3>
+            <p class="job-meta">Sumidenso Automotive Technologies Asia Corporation<br>Training Experience</p>
+          </div>
+          <ul>
+            <li>Studied C# programming fundamentals through structured training sessions and exercises.</li>
+            <li>Learned object-oriented programming (OOP) concepts and basic programming principles.</li>
+            <li>Participated in technical discussions and programming activities focused on C#.</li>
+            <li>Developed an understanding of software development fundamentals and problem-solving.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div>
+            <h3>Content Moderator</h3>
+            <p class="job-meta">Teleperformance Clark<br>June 2025 – May 2026</p>
+          </div>
+          <ul>
+            <li>Reviewed Facebook Marketplace listings to ensure compliance with platform policies.</li>
+            <li>Identified and flagged content that violated platform guidelines.</li>
+            <li>Maintained accuracy and attention to detail while processing moderation tasks.</li>
+            <li>Worked in a fast-paced, quality-driven environment while meeting performance targets.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-
-    <!-- FOOTER -->
-    <footer class="bg-dark text-white py-4">
-
-        <div class="container">
-
-            <div class="row align-items-center">
-
-                <div class="col-md-6">
-
-                    <h5>John Ronan Limjoco</h5>
-
-                    <p class="mb-0">
-                        Junior Frontend Developer | Aspiring Full Stack Developer
-                    </p>
-
-                </div>
-
-
-                <div class="col-md-6 text-md-end mt-3 mt-md-0">
-
-                    <a href="https://github.com/LimPogi"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="text-white me-3"
-                        aria-label="GitHub">
-
-                        <i class="bi bi-github fs-4"></i>
-
-                    </a>
-
-                    <a href="https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="text-white me-3"
-                        aria-label="LinkedIn">
-
-                        <i class="bi bi-linkedin fs-4"></i>
-
-                    </a>
-
-                    <a href="https://www.facebook.com/LimjocoJohn6"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="text-white"
-                        aria-label="Facebook">
-
-                        <i class="bi bi-facebook fs-4"></i>
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <hr>
-
-            <div class="text-center">
-
-                © <span id="currentYear">2026</span>
-                John Ronan Limjoco. All Rights Reserved.
-
-            </div>
-
+    <section id="about" class="section section-tint">
+      <div class="container two-col">
+        <h2>About me</h2>
+        <div class="prose">
+          <p>Hi! I'm <strong>John Ronan C. Limjoco</strong>, an Information Systems graduate interested in building modern, responsive, and user-friendly web applications. I enjoy turning ideas into functional interfaces and continuously improving my development skills through practical projects.</p>
+          <p>I am currently expanding my web development knowledge through personal projects involving frontend interfaces, REST APIs, backend development, and database integration. My goal is to grow into a Full Stack Developer and contribute to building useful and reliable software applications.</p>
+          <dl class="facts">
+            <div><dt>Education</dt><dd>BS Information Systems</dd></div>
+            <div><dt>Location</dt><dd>Pampanga, Philippines</dd></div>
+          </dl>
         </div>
-
-    </footer>
-
-
-    <!-- BOOTSTRAP JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-
-    <!-- THEME TOGGLE, NAVIGATION AND SMALL INTERACTIONS -->
-    <script>
-
-        (function () {
-
-            "use strict";
-
-            const root = document.documentElement;
-            const toggleBtn = document.getElementById("themeToggle");
-            const icon = toggleBtn ? toggleBtn.querySelector("i") : null;
-            const navbar = document.getElementById("navbar");
-
-            const navLinks = document.querySelectorAll(
-                "#navbar .nav-link"
-            );
-
-
-            // UPDATE THEME ICON
-            function updateIcon(theme) {
-
-                if (!icon) return;
-
-                icon.className = theme === "dark"
-                    ? "bi bi-sun-fill"
-                    : "bi bi-moon-stars-fill";
-
-            }
-
-
-            // APPLY CURRENT THEME
-            updateIcon(root.getAttribute("data-theme"));
-
-
-            // THEME TOGGLE
-            if (toggleBtn) {
-
-                toggleBtn.addEventListener("click", function () {
-
-                    const current = root.getAttribute("data-theme");
-
-                    const next = current === "dark"
-                        ? "light"
-                        : "dark";
-
-                    root.setAttribute("data-theme", next);
-
-                    try {
-                        localStorage.setItem("theme", next);
-                    } catch (error) {
-                        console.warn("Theme preference could not be saved.");
-                    }
-
-                    updateIcon(next);
-
-                });
-
-            }
-
-
-            // NAVIGATION ACTIVE STATE
-            function updateActiveNav() {
-
-                const currentSection = window.location.hash || "#home";
-
-                navLinks.forEach(function (link) {
-
-                    const isActive = link.getAttribute("href") === currentSection;
-
-                    link.classList.toggle("active", isActive);
-
-                });
-
-            }
-
-
-            navLinks.forEach(function (link) {
-
-                link.addEventListener("click", function () {
-
-                    updateActiveNav();
-
-                    // Close mobile navigation after selecting a section
-                    if (navbar && navbar.classList.contains("show")) {
-
-                        const collapse = bootstrap.Collapse.getOrCreateInstance(navbar);
-
-                        collapse.hide();
-
-                    }
-
-                });
-
-            });
-
-
-            window.addEventListener("hashchange", updateActiveNav);
-
-            updateActiveNav();
-
-
-            // AUTOMATIC COPYRIGHT YEAR
-            const yearElement = document.getElementById("currentYear");
-
-            if (yearElement) {
-                yearElement.textContent = new Date().getFullYear();
-            }
-
-
-            // PAUSE PROJECT CAROUSELS WHEN NOT VISIBLE
-            const carousels = document.querySelectorAll(".project-card .carousel");
-
-            if ("IntersectionObserver" in window) {
-
-                const observer = new IntersectionObserver(function (entries) {
-
-                    entries.forEach(function (entry) {
-
-                        const carousel = bootstrap.Carousel.getOrCreateInstance(
-                            entry.target
-                        );
-
-                        if (entry.isIntersecting) {
-                            carousel.cycle();
-                        } else {
-                            carousel.pause();
-                        }
-
-                    });
-
-                }, {
-                    threshold: 0.15
-                });
-
-                carousels.forEach(function (carousel) {
-                    observer.observe(carousel);
-                });
-
-            }
-
-        })();
-
-    </script>
-
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Let's talk</h2>
+        <p class="intro">Have an opportunity or project in mind? Feel free to reach out.</p>
+        <a class="contact-email" href="mailto:cirolimjoco@gmail.com">cirolimjoco@gmail.com</a>
+        <div class="actions">
+          <button id="copyEmail" class="btn btn-sun" type="button">Copy email</button>
+          <a class="btn btn-ghost" href="tel:+639193164052"><i class="bi bi-telephone" aria-hidden="true"></i> 0919-316-4052</a>
+        </div>
+        <p id="copyStatus" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="currentYear">2026</span> John Ronan Limjoco</p>
+      <div class="socials">
+          <a href="https://github.com/LimPogi" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a href="https://www.linkedin.com/in/john-ronan-limjoco-a0085b400/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+          <a href="https://www.facebook.com/LimjocoJohn6" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
